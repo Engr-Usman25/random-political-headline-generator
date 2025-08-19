@@ -1,0 +1,31 @@
+START
+
+DEFINE list of subjects:
+    ["Imran Khan", "Nawaz Sharif", "Zardari", "Bilawal Bhutto", "Maryam Nawaz", "Fawad Chaudhry", "Shahbaz Sharif"]
+
+DEFINE list of actions:
+    ["launch", "cancel", "dance with", "eats", "declare war on", "order", "celebrate"]
+
+DEFINE list of places:
+    ["at the Lahore Fort", "Railway Station", "at the street of Anarkali", "Ravi River", "Model Town", "Faisal Town"]
+
+LOOP infinitely:
+    SELECT a random subject from the subjects list
+    SELECT a random action from the actions list
+    SELECT another random subject from the subjects list
+    SELECT a random place from the places list
+
+    COMBINE the selected elements into a headline:
+        "Breaking News: [Subject1] [Action] [Subject2] [Place]"
+
+    DISPLAY the headline
+
+    ASK user: "Do you want to see another headline? (yes/no):"
+    GET user input and convert to lowercase
+
+    IF user input is "no":
+        EXIT the loop
+
+DISPLAY "Thank you for reading the headlines!"
+
+END
